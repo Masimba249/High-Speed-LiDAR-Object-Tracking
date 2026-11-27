@@ -1,0 +1,25 @@
+G04 Layer: BoardOutlineLayer*
+G04 EasyEDA v6.5.42, 2024-04-17 14:58:28*
+G04 c2e220c2ea1a4655b314714dd4e4aa92,6810bbb384054526bad151d599cdda4d,10*
+G04 Gerber Generator version 0.2*
+G04 Scale: 100 percent, Rotated: No, Reflected: No *
+G04 Dimensions in millimeters *
+G04 leading zeros omitted , absolute positions ,4 integer and 5 decimal *
+%FSLAX45Y45*%
+%MOMM*%
+
+%ADD10C,0.2540*%
+D10*
+X7199995Y-7200000D02*
+G01*
+X0Y-7200000D01*
+X0Y0D01*
+X7199995Y0D02*
+G01*
+X7199995Y-7200000D01*
+X0Y0D02*
+G01*
+X7199995Y0D01*
+
+%LPD*%
+M02*
